@@ -434,6 +434,18 @@ body {
     background-color: #3498db;
 }
 
+.admin-assigned-user {
+    display: inline-block;
+    background-color: #dfe6e9;
+    color: #2c3e50;
+    font-size: 0.85rem;
+    padding: 0.3rem 0.6rem;
+    border-radius: 12px;
+    margin-right: 0.4rem;
+    font-weight: 500;
+}
+
+
 /* === User Dashboard Styling === */
 
 /* Base layout */

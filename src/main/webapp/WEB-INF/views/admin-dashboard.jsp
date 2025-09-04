@@ -29,6 +29,7 @@
             <thead>
                 <tr>
                     <th>Title</th>
+                    <th>Assigned Users</th>
                     <th>Status</th>
                     <th>Due Date</th>
                     <th>Comment</th>
@@ -38,6 +39,11 @@
                 <c:forEach var="task" items="${tasks}">
                     <tr>
                         <td>${task.title}</td>
+                        <td>
+						    <c:forEach var="user" items="${task.users}">
+						        <span class="admin-assigned-user">${user.username}</span>
+						    </c:forEach>
+						</td>
                         <td>${task.status}</td>
                         <td><fmt:formatDate value="${task.dueDateAsDate}" pattern="dd MMM yyyy" /></td>
                         <td>
